@@ -1,0 +1,6 @@
+flask
+flask-cors
+requests
+google-adk[extensions]
+pytest
+pytest-asyncio

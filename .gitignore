@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# Testing artifacts
+customers.db
+/test_*.py
+
+# Secrets
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+
+# Playwright automation artifacts
+.playwright-mcp/
+
+# adk web runtime session/artifact storage
+**/.adk/
+
+# AI-tooling / development artifacts, kept locally but not part of the public repo
+CLAUDE.md
+.claude/
+
+# Original tutorial notebooks this repo was forked/built from (not this session's work)
+mcp_customer_demo.ipynb
+adk_customer_agent.ipynb
+
+#screenshots
+screenshots/
